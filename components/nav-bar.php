@@ -3,7 +3,7 @@
 			<div class="container">
 				<div class="row">
 					<div class="col">
-						<div class="header_content d-flex flex-row align-items-center justify-content-start">
+						<div class="header_content d-flex flex-col align-items-center justify-content-start">
 							<div class="logo_container">
 								<a href="index.php">
 									<div class="logo_content">
@@ -14,7 +14,7 @@
 									</div>
 								</a>
 							</div>
-							<nav class="main_nav_contaner ">
+							<nav class="main_nav_container ">
 								<ul class="main_nav">
 									<li 
 										<?php 
@@ -36,7 +36,7 @@
 									</li>
 									<li 
 										<?php 
-										if ($current_page == 'courses.php') {
+										if ($current_page == 'activities.php') {
 											echo 'class="active"';
 										} 
 										?>
@@ -45,7 +45,7 @@
 									</li>
 									<li 
 										<?php 
-										if ($current_page == 'news.php') {
+										if ($current_page == 'gallery.php') {
 											echo 'class="active"';
 										} 
 										?>
@@ -64,7 +64,7 @@
 
 									<li 
 										<?php 
-										if ($current_page == 'blogs.php') {
+										if ($current_page == 'notice.php') {
 											echo 'class="active"';
 										} 
 										?>
@@ -82,13 +82,15 @@
 							</nav>
 
 		<!-- Language Toggle -->
-<div class="language-toggle mx-2">
+<div class="d-none d-lg-flex">
+	<div class="language-toggle mx-2">
   <button id="lang-toggle" class="lang-btn active border-0" data-lang="bn">বাংলা</button>
   <button id="lang-toggle" class="lang-btn border-0" data-lang="en">EN</button>
 </div>
 					
 <div class="donate-btn-section">
-	<a class="nav-donate-btn">Donate</a>
+	<a href="donate.php" class="nav-donate-btn">Donate</a>
+</div>
 </div>
 						</div>
 					</div>

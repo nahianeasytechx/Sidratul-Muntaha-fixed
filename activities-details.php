@@ -3,7 +3,12 @@ $current_page = basename($_SERVER['PHP_SELF']); // Get the current page name
 $page_title = 'Blank'; // Set the page title
 ?>
 <?php require './components/header.php'; ?>
-
+<style>
+	.parallax-window {
+    min-height: 308px;
+    background: transparent;
+}
+</style>
 <!--=======================================================================-->
 <!------------------------ Your Content Start From Here --------------------->
 <!--=======================================================================-->
@@ -33,7 +38,7 @@ $page_title = 'Blank'; // Set the page title
 </div>
 
 <!-- Program details start  -->
-<div class="container my-5 py-5 ">
+<div class="container  ">
 	<div class="row mt-5 ">
 		<div class="col-md-12 col-lg-6 program-details">
 			<h2>Program Details</h2>
@@ -151,6 +156,70 @@ $page_title = 'Blank'; // Set the page title
 
 
   <!-- Course Description End  -->
+
+
+<!-- ADD THIS SCRIPT AT THE BOTTOM, BEFORE THE CLOSING PHP TAG -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Amount button functionality
+    const amountButtons = document.querySelectorAll('.amount-btn:not(#otherBtn)');
+    const otherBtn = document.getElementById('otherBtn');
+    const donationInput = document.getElementById('donationAmount');
+
+    if (amountButtons.length > 0 && donationInput) {
+        amountButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                document.querySelectorAll('.amount-btn').forEach(btn => btn.classList.remove('active'));
+
+                // Add active class to clicked button
+                this.classList.add('active');
+
+                // Set the amount
+                const amount = this.getAttribute('data-amount');
+                donationInput.value = amount;
+            });
+        });
+    }
+
+    if (otherBtn && donationInput) {
+        otherBtn.addEventListener('click', function() {
+            // Remove active class from all buttons
+            document.querySelectorAll('.amount-btn').forEach(btn => btn.classList.remove('active'));
+
+            // Add active to Other button
+            this.classList.add('active');
+
+            // Clear and focus input
+            donationInput.value = '';
+            donationInput.focus();
+        });
+    }
+
+    if (donationInput) {
+        donationInput.addEventListener('input', function() {
+            const currentValue = this.value;
+            let matchFound = false;
+
+            amountButtons.forEach(button => {
+                if (button.getAttribute('data-amount') === currentValue) {
+                    document.querySelectorAll('.amount-btn').forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    matchFound = true;
+                }
+            });
+
+            if (!matchFound && currentValue !== '') {
+                document.querySelectorAll('.amount-btn').forEach(btn => btn.classList.remove('active'));
+                if (otherBtn) {
+                    otherBtn.classList.add('active');
+                }
+            }
+        });
+    }
+});
+</script>
+  
 <!--========================================================================-->
 <!---------------------------- Your Content End Here ------------------------->
 <!--========================================================================-->

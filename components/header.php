@@ -92,8 +92,7 @@ require 'database/dbConnection.php';
 		<!-- Header -->
 		<header class="header">
 
-			<?php require 'top-bar.php'; ?>
-
+			
 			<?php require 'nav-bar.php'; ?>
 
 			<?php require 'header-search-panel.php'; ?>

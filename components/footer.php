@@ -21,7 +21,7 @@
 			<script src="plugins/parallax-js-master/parallax.min.js"></script>
 				<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
 			<script src="js/custom.js"></script>
-			<script src="js/lanToggle.js"></script>
+			
 			<script src="js/lightbox.js"></script>
 			<?php
 		} else if ($current_page == 'about.php') {
@@ -115,5 +115,6 @@
 			<?php
 		}
 	?>
+	<script src="js/lanToggle.js"></script>
 </body>
 </html>

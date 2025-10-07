@@ -36,8 +36,8 @@ $page_title = 'Home'; // Set the page title
 										<div class="home_subtitle">Sidratul Muntaha Foundation is a non-political, non-profit government-registered organization dedicated to education, da'wah and total human welfare. Registration Number: .</div>
 									</div>
 									<div class="home_buttons">
-										<div class="button home_button"><a href="#">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
-										<div class="button home_button"><a href="#">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities-detials.php">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities.php">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
 									</div>
 								</div>
 							</div>
@@ -61,8 +61,8 @@ $page_title = 'Home'; // Set the page title
 										<div class="home_subtitle">Sidratul Muntaha Foundation is a non-political, non-profit government-registered organization dedicated to education, da'wah and total human welfare. Registration Number: .</div>
 									</div>
 									<div class="home_buttons">
-										<div class="button home_button"><a href="#">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
-										<div class="button home_button"><a href="#">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities-details.php">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities.php">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
 									</div>
 								</div>
 							</div>
@@ -86,8 +86,8 @@ $page_title = 'Home'; // Set the page title
 										<div class="home_subtitle">Sidratul Muntaha Foundation is a non-political, non-profit government-registered organization dedicated to education, da'wah and total human welfare. Registration Number: .</div>
 									</div>
 									<div class="home_buttons">
-										<div class="button home_button"><a href="#">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
-										<div class="button home_button"><a href="#">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities-details.php">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities.php">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
 									</div>
 								</div>
 							</div>
@@ -101,7 +101,7 @@ $page_title = 'Home'; // Set the page title
 </div>
 
 <!-- Featured Course -->
-<div class="featured">
+<div class="featured my-5">
 	<div class="container">
 		<div class="row">
 			<div class="col">
@@ -356,13 +356,13 @@ $page_title = 'Home'; // Set the page title
 
 			</div>
 
-			<!-- Events -->
+			<!-- Notices -->
 
 			<div class="col-lg-4 grouped_col">
 				<div class="grouped_title">Latest Notices</div>
 				<div class="events">
 
-					<!-- Event -->
+					<!-- Notice -->
 					<div class="event d-flex flex-row align-items-start justify-content-start">
 						<div>
 							<div class="event_date d-flex flex-column align-items-center justify-content-center">
@@ -371,12 +371,12 @@ $page_title = 'Home'; // Set the page title
 							</div>
 						</div>
 						<div class="event_body">
-							<div class="event_title"><a href="#">New Marketing Course Release</a></div>
+							<div class="event_title"><a href="notice-details.php">New Marketing Course Release</a></div>
 							<div class="event_subtitle">Location: Online Platform</div>
 						</div>
 					</div>
 
-					<!-- Event -->
+					<!-- Notice -->
 					<div class="event d-flex flex-row align-items-start justify-content-start">
 						<div>
 							<div class="event_date d-flex flex-column align-items-center justify-content-center">
@@ -385,12 +385,12 @@ $page_title = 'Home'; // Set the page title
 							</div>
 						</div>
 						<div class="event_body">
-							<div class="event_title"><a href="#">Students Art Workshop</a></div>
+							<div class="event_title"><a href="notice-details.php">Students Art Workshop</a></div>
 							<div class="event_subtitle">Location: Online Platform</div>
 						</div>
 					</div>
 
-					<!-- Event -->
+					<!-- Notice -->
 					<div class="event d-flex flex-row align-items-start justify-content-start">
 						<div>
 							<div class="event_date d-flex flex-column align-items-center justify-content-center">
@@ -399,12 +399,12 @@ $page_title = 'Home'; // Set the page title
 							</div>
 						</div>
 						<div class="event_body">
-							<div class="event_title"><a href="#">Launch Party for a new Platform</a></div>
+							<div class="event_title"><a href="notice-details.php">Launch Party for a new Platform</a></div>
 							<div class="event_subtitle">Location: Online Platform</div>
 						</div>
 					</div>
 
-					<!-- Event -->
+					<!-- Notice -->
 					<div class="event d-flex flex-row align-items-start justify-content-start">
 						<div>
 							<div class="event_date d-flex flex-column align-items-center justify-content-center">
@@ -413,12 +413,12 @@ $page_title = 'Home'; // Set the page title
 							</div>
 						</div>
 						<div class="event_body">
-							<div class="event_title"><a href="#">New Marketing Course</a></div>
+							<div class="event_title"><a href="notice-details.php">New Marketing Course</a></div>
 							<div class="event_subtitle">Location: Online Platform</div>
 						</div>
 					</div>
 
-					<!-- Event -->
+					<!-- Notice -->
 					<div class="event d-flex flex-row align-items-start justify-content-start">
 						<div>
 							<div class="event_date d-flex flex-column align-items-center justify-content-center">
@@ -427,7 +427,7 @@ $page_title = 'Home'; // Set the page title
 							</div>
 						</div>
 						<div class="event_body">
-							<div class="event_title"><a href="#">New Marketing Course</a></div>
+							<div class="event_title"><a href="notice-details.php">New Marketing Course</a></div>
 							<div class="event_subtitle">Location: Online Platform</div>
 						</div>
 					</div>
@@ -435,13 +435,13 @@ $page_title = 'Home'; // Set the page title
 				</div>
 			</div>
 
-			<!-- Notice -->
+			<!-- Activities -->
 
 			<div class="col-lg-4 grouped_col">
 				<div class="grouped_title">Upcoming Activities</div>
 				<div class="news">
 
-					<!-- News Post -->
+					<!-- Activity -->
 					<div class="news_post d-flex flex-row align-items-start justify-content-start">
 						<div>
 							<div class="news_post_image"><img src="images/news_1.jpg" alt="https://unsplash.com/@beccatapert"></div>
