@@ -19,7 +19,9 @@
 			<script src="plugins/video-js/video.min.js"></script>
 			<script src="plugins/video-js/Youtube.min.js"></script>
 			<script src="plugins/parallax-js-master/parallax.min.js"></script>
+				<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
 			<script src="js/custom.js"></script>
+			<script src="js/lanToggle.js"></script>
 			<script src="js/lightbox.js"></script>
 			<?php
 		} else if ($current_page == 'about.php') {
@@ -69,6 +71,46 @@
 			<script src="plugins/easing/easing.js"></script>
 			<script src="plugins/parallax-js-master/parallax.min.js"></script>
 			<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+			<script src="js/news.js"></script>
+			<?php
+		}
+		else if ($current_page == 'notice.php') {
+			?>
+			<!-- Notice -->
+			<script src="js/jquery-3.2.1.min.js"></script>
+			<script src="styles/bootstrap4/bootstrap.min.js"></script>
+			<script src="plugins/easing/easing.js"></script>
+			<script src="plugins/parallax-js-master/parallax.min.js"></script>
+			<script src="js/news.js"></script>
+			<?php
+		}
+		else if ($current_page == 'notice-details.php') {
+			?>
+			<!-- Notice -->
+			<script src="js/jquery-3.2.1.min.js"></script>
+			<script src="styles/bootstrap4/bootstrap.min.js"></script>
+			<script src="plugins/easing/easing.js"></script>
+			<script src="plugins/parallax-js-master/parallax.min.js"></script>
+			<script src="js/news.js"></script>
+			<?php
+		}
+		else if ($current_page == 'activities-details.php') {
+			?>
+			<!-- Notice -->
+			<script src="js/jquery-3.2.1.min.js"></script>
+			<script src="styles/bootstrap4/bootstrap.min.js"></script>
+			<script src="plugins/easing/easing.js"></script>
+			<script src="plugins/parallax-js-master/parallax.min.js"></script>
+			<script src="js/news.js"></script>
+			<?php
+		}
+		else if ($current_page == 'donate.php') {
+			?>
+			<!-- Notice -->
+			<script src="js/jquery-3.2.1.min.js"></script>
+			<script src="styles/bootstrap4/bootstrap.min.js"></script>
+			<script src="plugins/easing/easing.js"></script>
+			<script src="plugins/parallax-js-master/parallax.min.js"></script>
 			<script src="js/news.js"></script>
 			<?php
 		}

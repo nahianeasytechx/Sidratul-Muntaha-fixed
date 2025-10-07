@@ -3,7 +3,12 @@ $current_page = basename($_SERVER['PHP_SELF']); // Get the current page name
 $page_title = 'Gallery'; // Set the page title
 ?>
 <?php require './components/header.php'; ?>
-
+<style>
+.parallax-window {
+    min-height: 308px;
+    background: transparent;
+}
+</style>
 <!--=======================================================================-->
 <!------------------------ Your Content Start From Here --------------------->
 
@@ -34,7 +39,7 @@ $page_title = 'Gallery'; // Set the page title
 <div class="photos">
     <div class="container py-5 mt-5">
 
-        <div class="row pt-3">
+        <div class="row pt-3 mt-5">
             <?php
             // Array of photos
             $photos = [

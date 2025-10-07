@@ -6,7 +6,7 @@ $page_title = 'Contact'; // Set the page title
 <style>
 	@media(max-width:575px) {
 		.parallax-window {
-			min-height: 308px;
+			min-height: 290px;
 			background: transparent;
 		}
 	}
@@ -16,7 +16,8 @@ $page_title = 'Contact'; // Set the page title
 <!--=======================================================================-->
 
 <!-- Home -->
-<div class="home">
+<div class="about-home">
+	<div class="home">
 	<div class="home_background parallax_background parallax-window" data-parallax="scroll" data-image-src="images/about.jpg" data-speed="0.8"></div>
 	<div class="home_container">
 		<div class="container">
@@ -35,6 +36,7 @@ $page_title = 'Contact'; // Set the page title
 			</div>
 		</div>
 	</div>
+</div>
 </div>
 
 <div class="container my-5">

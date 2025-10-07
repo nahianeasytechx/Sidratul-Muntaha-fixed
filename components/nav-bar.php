@@ -14,7 +14,7 @@
 									</div>
 								</a>
 							</div>
-							<nav class="main_nav_contaner mx-auto">
+							<nav class="main_nav_contaner ">
 								<ul class="main_nav">
 									<li 
 										<?php 
@@ -81,6 +81,15 @@
 								</div>
 							</nav>
 
+		<!-- Language Toggle -->
+<div class="language-toggle mx-2">
+  <button id="lang-toggle" class="lang-btn active border-0" data-lang="bn">বাংলা</button>
+  <button id="lang-toggle" class="lang-btn border-0" data-lang="en">EN</button>
+</div>
+					
+<div class="donate-btn-section">
+	<a class="nav-donate-btn">Donate</a>
+</div>
 						</div>
 					</div>
 				</div>

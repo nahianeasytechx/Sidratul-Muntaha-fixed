@@ -9,7 +9,8 @@ $page_title = 'Contact'; // Set the page title
 <!--=======================================================================-->
 
     <!-- Home -->
-	<div class="home">
+<div class="contact-home">
+		<div class="home">
 		<!-- Background image artist https://unsplash.com/@thepootphotographer -->
 		<div class="home_background parallax_background parallax-window" data-parallax="scroll" data-image-src="images/contact.jpg" data-speed="0.8"></div>
 		<div class="home_container">
@@ -30,6 +31,7 @@ $page_title = 'Contact'; // Set the page title
 			</div>
 		</div>
 	</div>
+</div>
 
 	<!-- Contact -->
 	<div class="contact">

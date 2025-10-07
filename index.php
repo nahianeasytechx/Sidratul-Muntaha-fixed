@@ -3,7 +3,13 @@ $current_page = basename($_SERVER['PHP_SELF']); // Get the current page name
 $page_title = 'Home'; // Set the page title
 ?>
 <?php require './components/header.php'; ?>
-
+<style>
+	@media(max-width:575px){
+		.home_container {
+    bottom: 145px;
+}
+	}
+</style>
 <!--=======================================================================-->
 <!------------------------ Your Content Start From Here --------------------->
 <!--=======================================================================-->
@@ -99,7 +105,7 @@ $page_title = 'Home'; // Set the page title
 	<div class="container">
 		<div class="row">
 			<div class="col">
-		
+
 				<div class="home_slider_nav_container d-flex flex-row align-items-start justify-content-between">
 					<div class="home_slider_nav home_slider_prev trans_200"><i class="fa fa-angle-left" aria-hidden="true"></i></div>
 					<div class="home_slider_nav home_slider_next trans_200"><i class="fa fa-angle-right" aria-hidden="true"></i></div>
@@ -123,7 +129,7 @@ $page_title = 'Home'; // Set the page title
 							</div>
 						</div>
 						<div class="col-lg-6 featured_col">
-					
+
 							<div class="featured_background" style="background-image:url(images/belowBanner.jpg)"></div>
 						</div>
 					</div>
@@ -302,7 +308,6 @@ $page_title = 'Home'; // Set the page title
 			<div class="col-lg-4 grouped_col">
 				<div class="grouped_title">Why Choose Us?</div>
 				<div class="accordions">
-
 					<div class="accordion_container">
 						<div class="accordion d-flex flex-row align-items-center active">
 							<div>Mauris vehicula nisi congue?</div>
@@ -500,12 +505,12 @@ $page_title = 'Home'; // Set the page title
 						<!-- Video poster image artist: https://unsplash.com/@annademy -->
 						<!-- <video id="vid1" class="video-js vjs-default-skin" controls data-setup='{ "poster": "images/video.jpg", "techOrder": ["youtube"], "sources": [{ "type": "video/youtube", "src": "https://www.youtube.com/watch?v=wShlz3zKWHo"}], "youtube": { "iv_load_policy": 1 } }'>
 							</video> -->
-<iframe width="100%" height="100%" 
-    src="https://www.youtube.com/embed/Ki_8YzLoUv8" 
+						<iframe width="100%" height="100%"
+							src="https://www.youtube.com/embed/Ki_8YzLoUv8"
 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    allowfullscreen>
-</iframe>
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+							allowfullscreen>
+						</iframe>
 					</div>
 				</div>
 			</div>
@@ -517,23 +522,36 @@ $page_title = 'Home'; // Set the page title
 	<div class="container py-5">
 		<h1 class="text-center py-2">Photos</h1>
 		<div class="row pt-3 ">
+
 			<div class="col-sm-12 col-md-6 col-lg-4 image-alignment">
-				<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (7).jpeg" alt="" class="">
+				<a href="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (7).jpeg" data-lightbox="news-gallery">
+					<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (7).jpeg" alt="" class="img-fluid ">
+				</a>
 			</div>
 			<div class="col-sm-12 col-md-6 col-lg-4 image-alignment">
-				<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (2).jpeg" alt="">
+				<a href="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (2).jpeg" data-lightbox="news-gallery">
+					<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (2).jpeg" alt="" class="img-fluid ">
+				</a>
 			</div>
 			<div class="col-sm-12 col-md-6 col-lg-4 image-alignment">
-				<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (3).jpeg" alt="">
+				<a href="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (3).jpeg" data-lightbox="news-gallery">
+					<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (3).jpeg" alt="" class="img-fluid ">
+				</a>
 			</div>
 			<div class="col-sm-12 col-md-6 col-lg-4 image-alignment">
-				<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (4).jpeg" alt="">
+				<a href="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (4).jpeg" data-lightbox="news-gallery">
+					<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (4).jpeg" alt="" class="img-fluid ">
+				</a>
 			</div>
 			<div class="col-sm-12 col-md-6 col-lg-4 image-alignment">
-				<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (5).jpeg" alt="">
+				<a href="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (5).jpeg" data-lightbox="news-gallery">
+					<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (5).jpeg" alt="" class="img-fluid ">
+				</a>
 			</div>
 			<div class="col-sm-12 col-md-6 col-lg-4 image-alignment">
-				<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (6).jpeg" alt="">
+				<a href="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (8).jpeg" data-lightbox="news-gallery">
+					<img src="images/WhatsApp Image 2025-09-26 at 2.28.54 AM (8).jpeg" alt="images/whats" class="img-fluid ">
+				</a>
 			</div>
 		</div>
 		<div class="d-flex justify-content-center mt-4">
