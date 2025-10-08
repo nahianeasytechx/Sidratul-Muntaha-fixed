@@ -11,7 +11,7 @@ const activities = [
     tag: "Regular Projects",
     title: "Relief Program",
     link: "activities-details.php",
-    text: "Providing Relief to the wome in need which is a for supporting the society and trying to make people more",
+    text: "Providing Relief to the women in need which is a for supporting the society",
   },
   {
     image: "images/Financial Support For Madrasha Students.jpeg",

@@ -3,7 +3,7 @@
 			<div class="container">
 				<div class="row">
 					<div class="col">
-						<div class="header_content d-flex flex-col align-items-center justify-content-start">
+						<div class="header_content d-flex flex-col align-items-center justify-content-between">
 							<div class="logo_container">
 								<a href="index.php">
 									<div class="logo_content">

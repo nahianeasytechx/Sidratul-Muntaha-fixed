@@ -4,10 +4,10 @@ $page_title = 'Home'; // Set the page title
 ?>
 <?php require './components/header.php'; ?>
 <style>
-	@media(max-width:575px){
+	@media(max-width:575px) {
 		.home_container {
-    bottom: 145px;
-}
+			bottom: 145px;
+		}
 	}
 </style>
 <!--=======================================================================-->
@@ -36,7 +36,7 @@ $page_title = 'Home'; // Set the page title
 										<div class="home_subtitle">Sidratul Muntaha Foundation is a non-political, non-profit government-registered organization dedicated to education, da'wah and total human welfare. Registration Number: .</div>
 									</div>
 									<div class="home_buttons">
-										<div class="button home_button"><a href="activities-detials.php">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
+										<div class="button home_button"><a href="activities-details.php">Know more<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
 										<div class="button home_button"><a href="activities.php">All Activities<div class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></div></a></div>
 									</div>
 								</div>
@@ -142,15 +142,13 @@ $page_title = 'Home'; // Set the page title
 <!-- Courses -->
 <div class="courses">
 	<div class="container">
-		<div class="row">
-			<div class="col-lg-10 offset-lg-1">
+		<div class="row donate-form-bg">
+			<div class="col-lg-10 offset-lg-1 ">
 				<div class="section_title text-center">
 					<h2>Make Your Donation</h2>
 				</div>
 				<div class="section_subtitle">Planting Tree is Sadaqah Jariyah.As Long as animals and other people benifite from the tree ,the one wo planted it will continue to earn ...</div>
 			</div>
-		</div>
-		<div class="row">
 			<div class="col">
 				<div class="">
 					<form action="#" class="course_search_form d-flex flex-md-row gap-2 flex-column align-items-start justify-content-between">
@@ -162,6 +160,7 @@ $page_title = 'Home'; // Set the page title
 				</div>
 			</div>
 		</div>
+
 		<div class="row">
 			<div class="col">
 
@@ -448,8 +447,8 @@ $page_title = 'Home'; // Set the page title
 						</div>
 						<div class="news_post_body">
 							<div class="news_post_date">April 02, 2018</div>
-							<div class="news_post_title"><a href="news.html">Why Choose online education?</a></div>
-							<div class="news_post_author">By <a href="#">William Smith</a></div>
+							<div class="news_post_title"><a href="activities-details.php">Why Choose online education?</a></div>
+							<div class="news_post_author text-elipsis">description</div>
 						</div>
 					</div>
 
@@ -460,8 +459,10 @@ $page_title = 'Home'; // Set the page title
 						</div>
 						<div class="news_post_body">
 							<div class="news_post_date">April 02, 2018</div>
-							<div class="news_post_title"><a href="news.html">Books, Kindle or tablet?</a></div>
-							<div class="news_post_author">By <a href="#">William Smith</a></div>
+							<div class="news_post_title"><a href="activities-details.php">Why Choose online education?</a></div>
+							<div class="news_post_author text-elipsis">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquid veniam officia accusamus, voluptatem blanditiis eius, rerum omnis expedita minus saepe temporibus, obcaecati esse recusandae laudantium facilis dignissimos pariatur hic commodi!60
+
+							</div>
 						</div>
 					</div>
 
@@ -472,8 +473,8 @@ $page_title = 'Home'; // Set the page title
 						</div>
 						<div class="news_post_body">
 							<div class="news_post_date">April 02, 2018</div>
-							<div class="news_post_title"><a href="news.html">Why Choose online education?</a></div>
-							<div class="news_post_author">By <a href="#">William Smith</a></div>
+							<div class="news_post_title"><a href="activities-details.php">Why Choose online education?</a></div>
+							<div class="news_post_author text-elipsis">description</div>
 						</div>
 					</div>
 
@@ -484,8 +485,8 @@ $page_title = 'Home'; // Set the page title
 						</div>
 						<div class="news_post_body">
 							<div class="news_post_date">April 02, 2018</div>
-							<div class="news_post_title"><a href="news.html">Books, Kindle or tablet?</a></div>
-							<div class="news_post_author">By <a href="#">William Smith</a></div>
+							<div class="news_post_title"><a href="activities-details.php">Why Choose online education?</a></div>
+							<div class="news_post_author text-elipsis">description</div>
 						</div>
 					</div>
 
