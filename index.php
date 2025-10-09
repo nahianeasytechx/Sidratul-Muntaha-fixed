@@ -152,8 +152,21 @@ $page_title = 'Home'; // Set the page title
 			<div class="col">
 				<div class="">
 					<form action="#" class="course_search_form d-flex flex-md-row gap-2 flex-column align-items-start justify-content-between">
-						<div><input type="text" class="course_input" placeholder="Donation Fund" required="required"></div>
-						<div><input type="text" class="course_input" placeholder="Phone/ Email" required="required"></div>
+						<div>
+							<select class="course_input" required>
+								<option value="" disabled selected>Select Donation Category</option>
+								<option value="education">Education Support</option>
+								<option value="healthcare">Healthcare Aid</option>
+								<option value="food">Food & Nutrition</option>
+								<option value="disaster_relief">Disaster Relief</option>
+								<option value="orphan_support">Orphan Support</option>
+								<option value="mosque_fund">Mosque Fund</option>
+								<option value="environment">Environmental Projects</option>
+								<option value="other">Other</option>
+							</select>
+						</div>
+
+						<div><input type="text" class="course_input text-black" placeholder="Phone" required="required"></div>
 						<div><input type="text" class="course_input" placeholder="Donation Ammount" required="required"></div>
 						<button class="course_button"><span>Donate</span><span class="button_arrow"><i class="fa fa-angle-right" aria-hidden="true"></i></span></button>
 					</form>
@@ -506,12 +519,7 @@ $page_title = 'Home'; // Set the page title
 						<!-- Video poster image artist: https://unsplash.com/@annademy -->
 						<!-- <video id="vid1" class="video-js vjs-default-skin" controls data-setup='{ "poster": "images/video.jpg", "techOrder": ["youtube"], "sources": [{ "type": "video/youtube", "src": "https://www.youtube.com/watch?v=wShlz3zKWHo"}], "youtube": { "iv_load_policy": 1 } }'>
 							</video> -->
-						<iframe width="100%" height="100%"
-							src="https://www.youtube.com/embed/Ki_8YzLoUv8"
-
-							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-							allowfullscreen>
-						</iframe>
+					<iframe width="100%" height="100%" src="https://www.youtube.com/embed/7Y757eEzZlk?si=St5TWqWSxHTgD9RS" title="YouTube video player" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 					</div>
 				</div>
 			</div>
