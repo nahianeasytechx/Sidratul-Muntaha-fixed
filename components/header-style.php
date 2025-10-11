@@ -160,7 +160,10 @@
 
      /* Nav end */
      /* Home page css Start   */
-
+.parallax-window {
+    min-height: 308px;
+    background: transparent;
+}
      /* Banner Section start  */
 
      .button {
