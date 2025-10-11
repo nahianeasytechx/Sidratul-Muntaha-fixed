@@ -101,7 +101,7 @@ $page_title = 'Home'; // Set the page title
 </div>
 
 <!-- Featured Course -->
-<div class="featured my-5">
+<div class=" featured my-5">
 	<div class="container">
 		<div class="row">
 			<div class="col">
@@ -139,7 +139,7 @@ $page_title = 'Home'; // Set the page title
 </div>
 
 <!-- Courses -->
-<div class="courses">
+<div class="home-page courses">
 	<div class="container">
 		<div class="row donate-form-bg">
 			<div class="col-lg-10 offset-lg-1 ">

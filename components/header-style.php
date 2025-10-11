@@ -325,7 +325,7 @@
          background: #06CC6B;
      }
 
-     .course_body {
+   .home-page .course_body {
          width: 100%;
          padding-left: 34px;
          padding-right: 32px;
