@@ -118,13 +118,12 @@ $page_title = 'Home'; // Set the page title
 
 								</div>
 								<div class="featured_title">
-									<h3><a href="courses.html">For Ummah, With Sunnah</a></h3>
+									<h3><a href="activities.php">For Ummah, With Sunnah</a></h3>
 								</div>
 								<div class="featured_text ">The Ummah represents a powerful bond of unity among Muslims. Regardless of where they live or their cultural backgrounds, Muslims are considered part of one large family</div> <br />
 								<div class="featured_footer d-flex align-items-center justify-content-start">
 									<div class="featured_author_image"><img src="images/belowBanner.jpg" alt=""></div>
-									<div class="featured_author_name">By <a href="#">James S. Morrison</a></div>
-									<div class="featured_sales ml-auto"><span>352</span> Sales</div>
+									<div class="featured_author_name">By <a href="#">a Muslim</a></div>
 								</div>
 							</div>
 						</div>
@@ -188,14 +187,14 @@ $page_title = 'Home'; // Set the page title
 						<!-- Slider Item -->
 						<div class="owl-item">
 							<div class="course">
-								<div class="course_image"><img src="images/tree-plantation.webp" alt=""></div>
+								<div class="course_image"><a href="activities-details.php"><img src="images/tree-plantation.webp" alt=""></a></div>
 								<div class="course_body">
 									<div class="course_header d-flex flex-row align-items-center justify-content-start">
 										<div class="course_tag"><a href="#">Activities</a></div>
 
 									</div>
 									<div class="course_title">
-										<h3><a href="courses.html">Tree Plantation</a></h3>
+										<h3><a href="activities-details.php">Tree Plantation</a></h3>
 									</div>
 									<div class="course_text">Planting Tree is Sadaqah Jariyah.As Long as animals and other people benifite from the tree ,the one wo planted it will continue to earn ... </div>
 									<div class="course_footer d-flex align-items-center justify-content-start">
@@ -210,14 +209,14 @@ $page_title = 'Home'; // Set the page title
 						<!-- Slider Item -->
 						<div class="owl-item">
 							<div class="course">
-								<div class="course_image"><img src="images/self-reliance.webp" alt=""></div>
+								<div class="course_image"><a href="activities-details.php"><img src="images/self-reliance.webp" alt=""></a></div>
 								<div class="course_body">
 									<div class="course_header d-flex flex-row align-items-center justify-content-start">
 										<div class="course_tag"><a href="#">New</a></div>
 
 									</div>
 									<div class="course_title">
-										<h3><a href="courses.html">General Fund</a></h3>
+										<h3><a href="activities-details.php">General Fund</a></h3>
 									</div>
 									<div class="course_text">Planting Tree is Sadaqah Jariyah.As Long as animals and other people benifite from the tree ,the one wo planted it will continue to earn ...</div>
 									<div class="course_footer d-flex align-items-center justify-content-start">
@@ -232,14 +231,14 @@ $page_title = 'Home'; // Set the page title
 						<!-- Slider Item -->
 						<div class="owl-item">
 							<div class="course">
-								<div class="course_image"><img src="images/dawah-education.webp" alt="https://unsplash.com/@annademy"></div>
+								<div class="course_image"><a href="activities-details.php"><img src="images/dawah-education.webp" alt="https://unsplash.com/@annademy"></a></div>
 								<div class="course_body">
 									<div class="course_header d-flex flex-row align-items-center justify-content-start">
 										<div class="course_tag"><a href="#">Featured</a></div>
 
 									</div>
 									<div class="course_title">
-										<h3><a href="courses.html">Dawah</a></h3>
+										<h3><a href="activities-details.php">Dawah</a></h3>
 									</div>
 									<div class="course_text">Planting Tree is Sadaqah Jariyah.As Long as animals and other people benifite from the tree ,the one wo planted it will continue to earn ...</div>
 									<div class="course_footer d-flex align-items-center justify-content-start">

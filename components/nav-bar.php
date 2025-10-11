@@ -6,11 +6,11 @@
         				<div class="header_content d-flex flex-col align-items-center justify-content-between">
         					<div class="logo_container">
         						<a href="index.php">
-        							<div class="logo_content mt-2">
-        								<!-- <div class="logo_img">
-											<img src="images/logo.png" alt="">
-										</div> -->
-        								<h2><b>LOGO</b></h2>
+        							<div class="logo_content ">
+        								<div class="logo_img">
+											<img src="images/sidratul logo.png" alt="sidratul logo.png">
+										</div>
+        					
         							</div>
         						</a>
         					</div>

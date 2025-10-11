@@ -77,7 +77,10 @@
      .header_container .donate-btn-section a:hover {
          color: white;
      }
-
+.logo_img img{
+    object-fit: contain;
+    width: 60px;
+}
      .nav-donate-btn {
          display: block;
          padding: 10px 25px;
@@ -285,6 +288,16 @@
      /* Donation Part End   */
 
      /* Activities part start   */
+     .owl-carousel .owl-item img {
+
+         -webkit-border-top-left-radius: 20px;
+         -webkit-border-top-right-radius: 20px;
+         -moz-border-radius-topleft: 20px;
+         -moz-border-radius-topright: 20px;
+         border-top-left-radius: 20px;
+         border-top-right-radius: 20px;
+     }
+
      .course_tag {
          background: #02BD61;
      }
@@ -309,28 +322,24 @@
          background: #06CC6B;
      }
 
-     .owl-item .course_body {
-         border-radius: 0px 0px 20px 20px;
-         -webkit-border-radius: 0px 0px 20px 20px;
-         -moz-border-radius: 0px 0px 20px 20px;
+     .course_body {
+         width: 100%;
+         padding-left: 34px;
+         padding-right: 32px;
+         padding-top: 56px;
+         padding-bottom: 51px;
+         background: #fff;
+         margin-bottom: 20px;
+         box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+         margin-top: -2px;
+
+         -webkit-border-bottom-right-radius: 20px;
+         -webkit-border-bottom-left-radius: 20px;
+         -moz-border-radius-bottomright: 20px;
+         -moz-border-radius-bottomleft: 20px;
+         border-bottom-right-radius: 20px;
+         border-bottom-left-radius: 20px;
      }
-
-     .owl-carousel .owl-item img {
-         border-radius: 20px 20px 0px 0px;
-         -webkit-border-radius: 20px 20px 0px 0px;
-         -moz-border-radius: 20px 20px 0px 0px;
-     }
-.course_body {
-
-    width: 100%;
-    padding-left: 34px;
-    padding-right: 32px;
-    padding-top: 56px;
-    padding-bottom: 51px;
-    background: #fff;
-   box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
-
-}
 
      /* Activities part end   */
 
@@ -421,11 +430,12 @@
 
      /* About Page css Start   */
      .about {
-    width: 100%;
-    background: #FFFFFF;
-    padding-top: 28px;
-    padding-bottom: 111px;
-}
+         width: 100%;
+         background: #FFFFFF;
+         padding-top: 28px;
+         padding-bottom: 111px;
+     }
+
      .breadcrumbs ul li {
          color: #02BD61;
      }
@@ -469,12 +479,13 @@
 
          background: #000;
      }
+
      .tab_panels {
-    padding-left: 50px;
-    padding-right: 2px;
-    padding-top: 47px;
-    padding-bottom: 32px;
-}
+         padding-left: 50px;
+         padding-right: 2px;
+         padding-top: 47px;
+         padding-bottom: 32px;
+     }
 
      /* .tab_panels {
          padding-left: 43px;
@@ -495,6 +506,10 @@
          width: 200px;
          display: block;
          white-space: nowrap;
+     }
+
+     .course_title h3 a:hover {
+         color: #02BD61;
      }
 
      .text-elipsis {
@@ -747,10 +762,7 @@
          color: #02BD61;
      }
 
-     .course_body {
-         border-radius: 0px;
 
-     }
 
      .card-bg {
          background-color: #008E48;
@@ -828,7 +840,7 @@
          padding: 1.25rem;
          border-radius: 12px;
          margin-bottom: 1.75rem;
-         border-left: 5px solid #019f51;
+         border-left: 2px solid #019f51;
          color: #ffffff;
          box-shadow: 0 2px 10px rgba(2, 189, 97, 0.2);
      }
@@ -889,19 +901,27 @@
          font-size: 1rem;
      }
 
-     .donate-page .form-check {
-         position: relative;
-         display: block;
-         margin-bottom: .5rem;
-         margin: 23px;
-     }
+.donate-page  .payment-method{
+    padding: 5px 10px;
+box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+border-radius: 10px;
+    
+}
+.donate-page .form-check {
+    position: relative;
+    display: block;
+    margin-bottom: .5rem;
+    margin: 1px 24px;
+    
+}
 
      .donate-page .form-control {
-         border: 2px solid #e9ecef;
+         border: 1px solid #e9ecef;
          padding: 0.875rem 1.125rem;
          transition: all 0.2s ease;
          font-size: 1rem;
          border-radius: 10px;
+         color: #000;
      }
 
      .donate-page .form-control:focus {
@@ -914,16 +934,26 @@
          border-radius: 10px;
          overflow: hidden;
      }
+     .donate_card_bg .card-btn a {
+    background-color: #f78b04;
+    color: #fff;
+}
 
-     .donate-page .input-group-text {
-         background: linear-gradient(135deg, #02BD61 0%, #019f51 100%);
-         border: 2px solid #02BD61;
-         border-right: none;
-         color: #ffffff;
-         font-weight: 700;
-         padding: 0.875rem 1.25rem;
-         font-size: 1.1rem;
-     }
+.donate-page .input-group-text {
+    background: linear-gradient(135deg, #02BD61 0%, #019f51 100%);
+    border: 2px solid #02BD61;
+    border-right: none;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.875rem 1.25rem;
+    font-size: 1.1rem;
+}
+.donate-page .category_options{
+    border: 1px solid gainsboro;
+    outline: none;
+    color: black;
+    border-radius: 10px;
+}
 
      .donate-page .input-group .form-control {
          border-left: none;
@@ -941,9 +971,9 @@
      .donate-page .btn-donate {
          background: linear-gradient(135deg, #02BD61 0%, #019f51 100%);
          border: none;
-         padding: 1.125rem 2rem;
-         font-size: 1.25rem;
-         font-weight: 700;
+         padding: 8px 24px;
+         font-size: 17px;
+         font-weight: 600;
          border-radius: 12px;
          transition: all 0.3s ease;
          text-transform: uppercase;
@@ -1026,7 +1056,7 @@
 
              .donate_card_bg .card-btn a {
                  width: 105%;
-                 background-color: #D08322;
+                 background-color: #f78b04;
                  border-radius: 15px;
                  font-weight: 600;
                  padding: 10px 38px;

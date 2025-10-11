@@ -10,18 +10,19 @@ $page_title = 'Donate';
 <!--=======================================================================-->
 <div class="donate-home">
     <div class="home">
-    <div class="home_background parallax_background parallax-window" data-parallax="scroll" data-image-src="images/about.jpg" data-speed="0.8"></div>
-    <div class="home_container">
-        <div class="container">
-            <div class="row">
-                <div class="col">
-                    <div class="home_content text-center">
-                        <div class="home_title">Donate Now</div>
-                        <div class="breadcrumbs">
-                            <ul>
-                                <li><a href="index.php">Home</a></li>
-                                <li>Donate</li>
-                            </ul>
+        <div class="home_background parallax_background parallax-window" data-parallax="scroll" data-image-src="images/about.jpg" data-speed="0.8"></div>
+        <div class="home_container">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <div class="home_content text-center">
+                            <div class="home_title">Donate Now</div>
+                            <div class="breadcrumbs">
+                                <ul>
+                                    <li><a href="index.php">Home</a></li>
+                                    <li>Donate</li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -29,29 +30,28 @@ $page_title = 'Donate';
         </div>
     </div>
 </div>
-</div>
 
 <div class="donate-page ">
     <div class="container">
         <div class="row ">
             <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
-<div>
+                <div>
                     <h3 class="section-title">Make a Difference Today</h3>
-                <p class="section-description">
-                    Your generous donation helps us continue our mission to support communities in need. 
-                    Every contribution, no matter the size, makes a significant impact in transforming lives 
-                    and building a better future together.
+                    <p class="section-description">
+                        Your generous donation helps us continue our mission to support communities in need.
+                        Every contribution, no matter the size, makes a significant impact in transforming lives
+                        and building a better future together.
+                    </p>
+
+                    <p class="section-description">
+                        Join thousands of donors who are already making a difference. Your support provides
+                        essential resources, education, and hope to those who need it most.
+                    </p>
+                </div>
+                <img src="images/Financial Support For Madrasha Students.jpeg" alt="" class="w-100 ">
+                <p class="section-description pt-3">
+                    Bangladesh is a country prone to natural disasters. Every year, millions of people are affected by floods, cyclones, tidal waves, landslides and other natural disasters. Especially during the rainy season, about 26,000 square kilometers (18%) of the country is flooded, which causes extreme suffering and displacement of people in various regions, including the northern region. In addition, the lives of helpless people are disrupted by various disasters including cyclones, fires, cold waves. As-Sunnah Foundation has been working tirelessly to stand by the people affected by disasters across the country. Since its establishment, we have been implementing relief activities in emergency situations as well as long-term rehabilitation programs in various disasters.
                 </p>
-                
-                <p class="section-description">
-                    Join thousands of donors who are already making a difference. Your support provides 
-                    essential resources, education, and hope to those who need it most.
-                </p>
-</div>
-        <img src="images/Financial Support For Madrasha Students.jpeg" alt="" class="w-100 "> 
-                        <p class="section-description pt-3">
-Bangladesh is a country prone to natural disasters. Every year, millions of people are affected by floods, cyclones, tidal waves, landslides and other natural disasters. Especially during the rainy season, about 26,000 square kilometers (18%) of the country is flooded, which causes extreme suffering and displacement of people in various regions, including the northern region. In addition, the lives of helpless people are disrupted by various disasters including cyclones, fires, cold waves. As-Sunnah Foundation has been working tirelessly to stand by the people affected by disasters across the country. Since its establishment, we have been implementing relief activities in emergency situations as well as long-term rehabilitation programs in various disasters.
-                </p>      
             </div>
             <div class="col-lg-6 col-md-12">
                 <div class="donation-card">
@@ -99,14 +99,31 @@ Bangladesh is a country prone to natural disasters. Every year, millions of peop
                                 <label for="yourName" class="form-label">Your Name</label>
                                 <input type="text" class="form-control" id="yourName" name="name" placeholder="Enter your full name">
                             </div>
+                            <!-- Category -->
+                            <div class="mb-3">
+                                <label for="category" class="form-label">Category</label>
+                                <br>
+                                <select class="w-100 px-4 py-3 rounded-2  category_options" id="category" name="category">
+                                    <option value="">-- Select a category --</option>
+                                    <option value="education">Education Support</option>
+                                    <option value="healthcare">Healthcare Aid</option>
+                                    <option value="food">Food & Nutrition</option>
+                                    <option value="food">Food & Nutrition</option>
+                                    <option value="disaster_relief">Disaster Relief</option>
+                                    <option value="orphan_support">Orphan Support</option>
+                                    <option value="mosque_fund">Mosque Fund</option>
+                                    <option value="environment">Environmental Projects</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
 
-                            <!-- Phone / Email -->
+                            <!-- Phone  -->
                             <div class="mb-3">
                                 <label for="contact" class="form-label">
-                                    Phone / Email 
+                                    Phone
                                     <i class="bi bi-info-circle tooltip-icon" data-bs-toggle="tooltip" data-bs-placement="top" title="We'll send the receipt to this contact"></i>
                                 </label>
-                                <input type="text" class="form-control" id="contact" name="contact" placeholder="Enter phone number or email">
+                                <input type="tel" class="form-control" id="contact" name="contact" placeholder="Enter phone number ">
                             </div>
 
                             <!-- Donate on behalf of -->
@@ -125,7 +142,7 @@ Bangladesh is a country prone to natural disasters. Every year, millions of peop
                                         <input class="form-check-input mt-2" type="radio" name="paymentMethod" id="aamarpay" value="aamarpay" checked>
                                         <label class="form-check-label d-flex align-items-center " for="aamarpay">
                                             <span class="badge "><img src="images/ssl logo.png" alt=""></span>
-                                         
+
                                         </label>
                                     </div>
                                 </div>
@@ -136,20 +153,20 @@ Bangladesh is a country prone to natural disasters. Every year, millions of peop
                                 <p>
                                     <i class="bi bi-gift-fill me-2"></i>
                                     <strong>Tax Relief Available!</strong> You will receive tax relief when you donate to Sidratul Muntaha Foundation.
-                                    <a href="#" >Learn more</a>
+                                    <a href="#">Learn more</a>
                                 </p>
                             </div>
 
                             <!-- Donate Button -->
-                            <button type="submit" class="btn btn-success btn-donate w-100">
+                            <button type="submit" class="my-3 btn btn-success btn-donate w-100">
                                 <i class="bi bi-heart-fill me-2"></i>
                                 <span>Donate Now</span>
                             </button>
 
                             <!-- Terms -->
                             <div class="terms-text">
-                                By donating you agree to our 
-                                <a href="#">Terms and Conditions</a> and 
+                                By donating you agree to our
+                                <a href="#">Terms and Conditions</a> and
                                 <a href="#">Privacy Policy</a>
                             </div>
                         </form>
