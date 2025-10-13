@@ -32,6 +32,7 @@ require 'database/dbConnection.php';
 		<link rel="stylesheet" type="text/css" href="styles/main_styles.css">
 		<link rel="stylesheet" type="text/css" href="styles/responsive.css">
 		<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+		<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 	<?php
 	} else if ($current_page == 'about.php') {
 	?>
@@ -72,12 +73,20 @@ require 'database/dbConnection.php';
 		<link rel="stylesheet" type="text/css" href="styles/news.css">
 		<link rel="stylesheet" type="text/css" href="styles/news_responsive.css">
 	<?php
-	} else if ($current_page == 'donate.php') {
+	} 
+	else if ($current_page == 'donate.php') {
 	?>
 		<link rel="stylesheet" type="text/css" href="styles/news.css">
 		<link rel="stylesheet" type="text/css" href="styles/news_responsive.css">
 	<?php
 	}
+	else if ($current_page == 'donation-fund.php') {
+	?>
+		<link rel="stylesheet" type="text/css" href="styles/courses.css">
+		<link rel="stylesheet" type="text/css" href="styles/courses_responsive.css">
+	<?php
+	}
+
 	?>
 
 	<!-- Custom CSS -->
