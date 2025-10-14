@@ -59,7 +59,9 @@
          border-radius: 15px;
      }
 
-
+.main_nav, .search_button {
+    margin-top: 5px;
+}
      .main_nav_container {
          margin: 0 auto;
      }
@@ -74,6 +76,9 @@
          border-radius: 5px;
      }
 
+     .donate-btn-section{
+        margin-left:30px
+     }
      .header_container .donate-btn-section a {
          color: white;
      }
@@ -175,7 +180,12 @@
          width: 100%;
          height: 90vh;
      }
-
+.home_container {
+    position: absolute;
+    bottom: 132px;
+    left: 0;
+    width: 100%;
+}
      /* Banner Section start  */
 
      .button {
@@ -328,6 +338,46 @@
 
 
 
+     }
+
+     .donate-preview_item .course .course_image img {
+         border-top-left-radius: 20px;
+         border-top-right-radius: 20px;
+     }
+
+
+     .donate-preview_item .course .course_body {
+         width: 100%;
+         padding-left: 20px;
+         padding-right: 32px;
+         padding-top: 25px;
+         padding-bottom: 25px;
+         background: #fff;
+         margin-bottom: 20px;
+         box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+         margin-top: -2px;
+         -webkit-border-bottom-right-radius: 20px;
+         -webkit-border-bottom-left-radius: 20px;
+         -moz-border-radius-bottomright: 20px;
+         -moz-border-radius-bottomleft: 20px;
+         border-bottom-right-radius: 20px;
+         border-bottom-left-radius: 20px;
+         border: 1px solid #ccc;
+     }
+     .donate-preview_item-btn{
+        width: 100%;
+        padding: 10px 0;
+        border-radius: 8px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 17px;
+        font-weight: 600;
+        background: #008E48;
+        text-align: center;
+     }
+     .donate-preview_item-btn:hover{
+        color: #fff;
+        background: #02BD61;
      }
 
      .donate-form-bg {
@@ -695,7 +745,7 @@
          font-size: 18px;
          overflow: hidden;
          text-overflow: ellipsis;
-         width: 200px;
+         width: 300px;
          display: block;
          white-space: nowrap;
      }
@@ -712,6 +762,19 @@
          display: block;
          white-space: nowrap;
      }
+.text-truncated {
+  /* Modern syntax */
+  line-clamp: 3;
+
+
+  /* Legacy WebKit fallback */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 
      .course::after {
          background: #02BD61;
@@ -1258,9 +1321,37 @@
 
      /* Media queries start  */
      @media(max-width:991px) {
-.about-quotes .col-sm-12, .about-quotes .col-md-6, .about-quotes .col-lg-4:last-child {
-margin-top: 30px;
+        
+  /* Move donate button before the hamburger icon */
+  .donate-btn-section {
+    order: 1; 
+    margin-top: 3px;
+
+  }
+
+  .main_nav_container {
+    order: 2;
+  }
+
+  .hamburger {
+    order: 3;
+  }
+  .header_container .donate-btn-section a {
+    color: white;
+    font-size: 11px;
 }
+        .home_container {
+    position: absolute;
+    bottom: 132px;
+    left: 0;
+    width: 100%;
+}
+
+         .about-quotes .col-sm-12,
+         .about-quotes .col-md-6,
+         .about-quotes .col-lg-4:last-child {
+             margin-top: 30px;
+         }
 
          .header_container {
              left: 0;
@@ -1297,7 +1388,9 @@ margin-top: 30px;
          .main_nav_container {
              margin-right: 0;
          }
-
+.hamburger{
+    margin-top: 10px;
+}
          .donate_card_bg .card-btn a {
              width: 105%;
              background-color: #f78b04;
@@ -1328,6 +1421,10 @@ margin-top: 30px;
 
 
      @media(max-width:768px) {
+                 .home_container {
+             bottom: 119px;
+         }
+
          .donate-form-bg {
              margin-top: -45px;
              padding: 30px 0;
@@ -1390,6 +1487,9 @@ margin-top: 30px;
      }
 
      @media(max-width:575px) {
+        .home_container{
+            bottom: 68px;
+        }
          .index-page .home {
              width: 100%;
              height: 89vh;
@@ -1408,9 +1508,6 @@ margin-top: 30px;
              border-radius: 10px;
          }
 
-         .home_container {
-             bottom: 68px;
-         }
 
 
          .donate_card_bg .cardp p {

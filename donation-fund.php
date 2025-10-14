@@ -19,7 +19,7 @@ $page_title = 'Activities'; // Set the page title
 				<div class="row">
 					<div class="col">
 						<div class="home_content text-center">
-							<div class="home_title">Donation Fund</div>
+							<div class="home_title">Let's Make a Better Society</div>
 							<div class="breadcrumbs">
 								<ul>
 									<li><a href="index.php">Home</a></li>

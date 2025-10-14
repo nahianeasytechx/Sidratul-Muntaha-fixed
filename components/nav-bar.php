@@ -3,7 +3,7 @@
         	<div class=" container ">
         		<div class="row">
         			<div class="col">
-        				<div class="header_content d-flex flex-col align-items-center justify-content-between">
+        				<div class=" header_content d-flex flex-col align-items-center justify-content-between">
         					<div class="logo_container">
         						<a href="index.php">
         							<div class="logo_content ">
@@ -14,8 +14,8 @@
         							</div>
         						</a>
         					</div>
-        					<nav class="main_nav_container ">
-        						<ul class="main_nav">
+        					<nav class="main_nav_container d-flex ">
+        						<ul class="main_nav mt-2">
         							<li
         								<?php
 										if ($current_page == 'index.php') {
@@ -67,12 +67,15 @@
         							</li>
         						</ul>
 
-
+        						<div class="donate-btn-section ">
+        							<a href="donate.php" class="nav-donate-btn">Donate</a>
+        						</div>
         						<!-- Hamburger -->
 
         						<div class="hamburger menu_mm">
         							<i class="fa fa-bars menu_mm" aria-hidden="true"></i>
         						</div>
+								
         					</nav>
 
         					<!-- Language Toggle -->
@@ -83,9 +86,7 @@
 
         						</div> -->
 
-        						<div class="donate-btn-section d-none d-lg-block">
-        							<a href="donate.php" class="nav-donate-btn">Donate</a>
-        						</div>
+
         					</div>
         				</div>
         			</div>
