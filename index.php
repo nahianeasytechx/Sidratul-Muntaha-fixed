@@ -76,8 +76,10 @@ $page_title = 'Home'; // Set the page title
 				</div>
 			</div>
 		</div>
-		<h1 class="text-center mt-5 pt-5 pb-2 ">For Ummah, With Sunnah</h1>
-		<div class="about-quotes my-5">
+	<div class="section_title">
+			<h2 class="text-center  pt-5 pb-2 ">For Ummah, With Sunnah</h2>
+	</div>
+		<div class="about-quotes mb-5">
 			<div class="container mx-auto">
 				<div class="row">
 					<div class="col-sm-12 col-md-6 col-lg-4">
@@ -210,7 +212,7 @@ $page_title = 'Home'; // Set the page title
 		<h2>Donation Fund</h2>
 	</div>
 	<div class="row">
-		<div class="col-sm-12 col-md-6 col-lg-4">
+		<div class="col-sm-6 col-md-6 col-lg-4">
 			<div class="donate-preview_item">
 				<div class="course">
 					<div class="course_image"><a href="donate.php"><img src="images/regular donation.jpg" alt="" class="w-100"></a></div>
@@ -233,7 +235,7 @@ $page_title = 'Home'; // Set the page title
 				</div>
 			</div>
 		</div>
-		<div class="col-sm-12 col-md-6 col-lg-4">
+		<div class="col-sm-6 col-md-6 col-lg-4">
 
 			<div class="donate-preview_item">
 				<div class="course">
@@ -257,7 +259,7 @@ $page_title = 'Home'; // Set the page title
 				</div>
 			</div>
 		</div>
-		<div class="col-sm-12 col-md-6 col-lg-4">
+		<div class="col-sm-6 col-md-6 col-lg-4">
 
 			<div class="donate-preview_item">
 				<div class="course">
@@ -594,12 +596,26 @@ $page_title = 'Home'; // Set the page title
 			</div>
 		</div>
 	</div>
+
+<div class="container mx-auto">
+	<div class="section_title">
+		<h2 class="text-center">Our Associatives</h2>
+	</div>
+	<div class="d-flex justify-content-between my-5">
+
+<img src="images/islami bank.png" alt="" >
+<img src="images/Sidratul muntaha text1.png" alt="" >
+<img src="images/insurance.png" alt="" >
+
+	</div>
+</div>
+
+	<!-- Join -->
+	<?php require './components/join-platform-text.php'; ?>
 	<script>
 		AOS.init();
 	</script>
-	<!-- Join -->
-	<?php require './components/join-platform-text.php'; ?>
-
+	
 	<!--========================================================================-->
 	<!---------------------------- Your Content End Here ------------------------->
 	<!--========================================================================-->

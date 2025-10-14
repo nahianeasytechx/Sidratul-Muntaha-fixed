@@ -127,6 +127,11 @@
 	}
 	?>
 	<script src="js/lanToggle.js"></script>
+	<!-- Hidden Google Translate Element -->
+<div id="google_translate_element" style="display: none;"></div>
+
+
+
 	</body>
 
 	</html>

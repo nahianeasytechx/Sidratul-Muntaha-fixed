@@ -99,6 +99,9 @@ require 'database/dbConnection.php';
 	<div class="super_container">
 
 
+  <!-- Google Translate Dropdown -->
+  <div id="google_translate_element"></div>
+  
 		<!-- Header -->
 		<header class="header">
 

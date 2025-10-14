@@ -6,7 +6,7 @@
 2. Body and some general stuff
 *********************************/
      body {
-         overflow-x: hidden;
+         overflow-x: hidden !important;
      }
 
      ::selection {
@@ -59,9 +59,11 @@
          border-radius: 15px;
      }
 
-.main_nav, .search_button {
-    margin-top: 5px;
-}
+     .main_nav,
+     .search_button {
+         margin-top: 5px;
+     }
+
      .main_nav_container {
          margin: 0 auto;
      }
@@ -76,9 +78,10 @@
          border-radius: 5px;
      }
 
-     .donate-btn-section{
-        margin-left:30px
+     .donate-btn-section {
+         margin-left: 30px
      }
+
      .header_container .donate-btn-section a {
          color: white;
      }
@@ -180,12 +183,14 @@
          width: 100%;
          height: 90vh;
      }
-.home_container {
-    position: absolute;
-    bottom: 132px;
-    left: 0;
-    width: 100%;
-}
+
+     .home_container {
+         position: absolute;
+         bottom: 132px;
+         left: 0;
+         width: 100%;
+     }
+
      /* Banner Section start  */
 
      .button {
@@ -364,20 +369,22 @@
          border-bottom-left-radius: 20px;
          border: 1px solid #ccc;
      }
-     .donate-preview_item-btn{
-        width: 100%;
-        padding: 10px 0;
-        border-radius: 8px;
-        text-decoration: none;
-        color: #fff;
-        font-size: 17px;
-        font-weight: 600;
-        background: #008E48;
-        text-align: center;
+
+     .donate-preview_item-btn {
+         width: 100%;
+         padding: 10px 0;
+         border-radius: 8px;
+         text-decoration: none;
+         color: #fff;
+         font-size: 17px;
+         font-weight: 600;
+         background: #008E48;
+         text-align: center;
      }
-     .donate-preview_item-btn:hover{
-        color: #fff;
-        background: #02BD61;
+
+     .donate-preview_item-btn:hover {
+         color: #fff;
+         background: #02BD61;
      }
 
      .donate-form-bg {
@@ -745,7 +752,7 @@
          font-size: 18px;
          overflow: hidden;
          text-overflow: ellipsis;
-         width: 300px;
+         width: 100%;
          display: block;
          white-space: nowrap;
      }
@@ -762,19 +769,20 @@
          display: block;
          white-space: nowrap;
      }
-.text-truncated {
-  /* Modern syntax */
-  line-clamp: 3;
+
+     .text-truncated {
+         /* Modern syntax */
+         line-clamp: 3;
 
 
-  /* Legacy WebKit fallback */
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+         /* Legacy WebKit fallback */
+         display: -webkit-box;
+         -webkit-box-orient: vertical;
+         -webkit-line-clamp: 3;
 
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
+         overflow: hidden;
+         text-overflow: ellipsis;
+     }
 
      .course::after {
          background: #02BD61;
@@ -1274,20 +1282,42 @@
      }
 
      /* Footer part start   */
+     .footer {
+    width: 100%;
+    background: #0F2920;
+    color: #fff;
+    padding-top: 108px;
+    padding-bottom: 90px;
+}
+.footer_title {
+    color: #fff;
+}
      .footer_contact_title {
-         color: #06CC6B;
+         color: #fff;
      }
+     .footer_contact_line {
+    color: #fff;
+}
+     .footer_list li a {
+    color: #fff;
+}
 
      .footer_social ul li a i {
-         color: #017a3f;
+         color: #fff;
+     }
+     .footer_social ul li a  {
+         color: #fff;
      }
 
      .footer_social ul li a i:hover {
-         color: #02BD61;
+         color: #06CC6B;
      }
 
      .footer_list li a:hover {
          color: #06CC6B;
+     }
+     .footer p{
+        color: #fff;
      }
 
      /* Footer part End   */
@@ -1321,31 +1351,33 @@
 
      /* Media queries start  */
      @media(max-width:991px) {
-        
-  /* Move donate button before the hamburger icon */
-  .donate-btn-section {
-    order: 1; 
-    margin-top: 3px;
 
-  }
+         /* Move donate button before the hamburger icon */
+         .donate-btn-section {
+             order: 1;
+             margin-top: 3px;
 
-  .main_nav_container {
-    order: 2;
-  }
+         }
 
-  .hamburger {
-    order: 3;
-  }
-  .header_container .donate-btn-section a {
-    color: white;
-    font-size: 11px;
-}
-        .home_container {
-    position: absolute;
-    bottom: 132px;
-    left: 0;
-    width: 100%;
-}
+         .main_nav_container {
+             order: 2;
+         }
+
+         .hamburger {
+             order: 3;
+         }
+
+         .header_container .donate-btn-section a {
+             color: white;
+             font-size: 11px;
+         }
+
+         .home_container {
+             position: absolute;
+             bottom: 132px;
+             left: 0;
+             width: 100%;
+         }
 
          .about-quotes .col-sm-12,
          .about-quotes .col-md-6,
@@ -1378,248 +1410,252 @@
              font-weight: 600;
          }
 
-         .course_button {
+         .donate-form-bg .course_button {
              background: #02BD61;
              border-radius: 10px;
              margin-top: 34px;
              width: 100%;
          }
 
-         .main_nav_container {
-             margin-right: 0;
-         }
-.hamburger{
-    margin-top: 10px;
-}
-         .donate_card_bg .card-btn a {
-             width: 105%;
-             background-color: #f78b04;
-             border-radius: 15px;
-             font-weight: 600;
-             padding: 10px 38px;
-             border: 0;
-             cursor: pointer;
-             font-size: 13px;
-         }
 
-         .donate_card_bg .cardp p {
-             color: white;
-             font-size: 20px;
-             font-weight: 700;
-         }
+             .main_nav_container {
+                 margin-right: 0;
+             }
 
-         .menu {
-             width: 60%;
-             right: -100%;
-             padding-left: 30px;
-             padding-right: 30px;
-             padding-top: 80px;
+             .hamburger {
+                 margin-top: 10px;
+             }
 
-         }
-     }
+             .donate_card_bg .card-btn a {
+                 width: 105%;
+                 background-color: #f78b04;
+                 border-radius: 15px;
+                 font-weight: 600;
+                 padding: 10px 38px;
+                 border: 0;
+                 cursor: pointer;
+                 font-size: 13px;
+             }
 
+             .donate_card_bg .cardp p {
+                 color: white;
+                 font-size: 20px;
+                 font-weight: 700;
+             }
 
+             .menu {
+                 width: 60%;
+                 right: -100%;
+                 padding-left: 30px;
+                 padding-right: 30px;
+                 padding-top: 80px;
 
-     @media(max-width:768px) {
-                 .home_container {
-             bottom: 119px;
-         }
-
-         .donate-form-bg {
-             margin-top: -45px;
-             padding: 30px 0;
-             background: #E8B65D;
-             background-image: url("images/donate bg.svg");
-             border-radius: 10px;
+             }
          }
 
 
 
-         index-page .home {
-             width: 100%;
-             height: 86vh;
+         @media(max-width:768px) {
+             .home_container {
+                 bottom: 119px;
+             }
+
+             .donate-form-bg {
+                 margin-top: -45px;
+                 padding: 30px 0;
+                 background: #E8B65D;
+                 background-image: url("images/donate bg.svg");
+                 border-radius: 10px;
+             }
+
+
+
+             index-page .home {
+                 width: 100%;
+                 height: 86vh;
+             }
+
+             .home-background {
+                 min-height: 92vh;
+             }
+
+             /* Text and buttons on top */
+             .home-background .content h1 {
+                 margin-top: 40px;
+                 color: #fff;
+                 font-size: 50px;
+                 line-height: 50px;
+
+             }
+
+             .home-background .content p {
+                 color: #fff;
+                 font-size: 16px;
+                 line-height: 28.4px;
+
+             }
+
+             .program-details {
+                 margin: 40px 0;
+
+             }
+
+             .donate-form-bg {
+                 margin-top: -157px;
+                 padding: 50px 0;
+                 background: #E8B65D;
+                 background-image: url("images/donate bg.svg");
+                 border-radius: 10px;
+             }
+
+             .donate_card_bg .cardp p {
+                 color: white;
+                 font-size: 18px;
+                 font-weight: 700;
+             }
+
+             .donate_card_bg .card-btn a {
+                 width: 110%;
+                 padding: 10px 18px;
+                 font-size: 13px;
+             }
          }
 
-         .home-background {
-             min-height: 92vh;
+         @media(max-width:575px) {
+             .home_container {
+                 bottom: 68px;
+             }
+
+             .index-page .home {
+                 width: 100%;
+                 height: 89vh;
+             }
+
+             .home-background {
+                 width: 100%;
+                 height: 89vh;
+             }
+
+             .donate-form-bg {
+                 margin-top: -157x;
+                 padding: 40px;
+                 background: #E8B65D;
+                 background-image: url("images/donate bg.svg");
+                 border-radius: 10px;
+             }
+
+
+
+             .donate_card_bg .cardp p {
+                 color: white;
+                 font-size: 17px;
+                 font-weight: 700;
+             }
+
+             .course_button {
+                 background: #02BD61;
+                 border-radius: 10px;
+                 width: 97%;
+             }
+
+             .donate_card_bg .card-btn a {
+                 width: 105%;
+                 background-color: #D08322;
+                 border-radius: 15px;
+                 font-weight: 600;
+                 padding: 10px 38px;
+                 border: 0;
+                 cursor: pointer;
+                 font-size: 13px;
+             }
+
+             .notice {
+                 margin-top: 189px;
+             }
+
+             .notice-page .card_container {
+                 margin: 161px 0;
+             }
+
+             .donate-page .card-body {
+                 padding: 1.5rem !important;
+             }
+
+             .donate-page .btn-donate {
+                 font-size: 1.125rem;
+                 padding: 1rem;
+             }
          }
 
-         /* Text and buttons on top */
-         .home-background .content h1 {
-             margin-top: 40px;
-             color: #fff;
-             font-size: 50px;
-             line-height: 50px;
+         @media(max-width:460px) {
 
+             .index-page .home {
+                 width: 100%;
+                 height: 89vh;
+             }
+
+             .home-background {
+                 width: 100%;
+                 height: 89vh;
+             }
+
+             .home-background .btn {
+                 margin: 10px;
+                 padding: 10px 17px;
+                 font-size: 14px
+             }
+
+             .home_container {
+                 bottom: 68px;
+             }
+
+             .home-background .content h1 {
+                 margin-top: -55px;
+                 color: #fff;
+                 font-size: 36px;
+                 line-height: 50px;
+             }
+
+             .home-background .content p {
+                 color: #fff;
+                 font-size: 14px;
+                 line-height: 28.4px;
+             }
+
+             .donate_card_bg .cardp p {
+                 color: white;
+                 font-size: 17px;
+                 font-weight: 700;
+             }
+
+             .donate_card_bg .card-btn a {
+                 width: 100%;
+                 border-radius: 15px;
+                 padding: 10px 12px;
+                 font-size: 13px;
+                 margin-left: 0 auto;
+             }
+
+             .donate-form-bg {
+                 margin-top: -214px;
+                 padding: 40px 0;
+                 background: #E8B65D;
+                 background-image: url("images/donate bg.svg");
+                 border-radius: 10px;
+             }
+
+             .course_search_form>div {
+                 width: 102%;
+                 margin-bottom: 15px;
+             }
+
+             .notice {
+                 margin-top: 189px;
+             }
          }
 
-         .home-background .content p {
-             color: #fff;
-             font-size: 16px;
-             line-height: 28.4px;
-
-         }
-
-         .program-details {
-             margin: 40px 0;
-
-         }
-
-         .donate-form-bg {
-             margin-top: -157px;
-             padding: 50px 0;
-             background: #E8B65D;
-             background-image: url("images/donate bg.svg");
-             border-radius: 10px;
-         }
-
-         .donate_card_bg .cardp p {
-             color: white;
-             font-size: 18px;
-             font-weight: 700;
-         }
-
-         .donate_card_bg .card-btn a {
-             width: 110%;
-             padding: 10px 18px;
-             font-size: 13px;
-         }
-     }
-
-     @media(max-width:575px) {
-        .home_container{
-            bottom: 68px;
-        }
-         .index-page .home {
-             width: 100%;
-             height: 89vh;
-         }
-
-         .home-background {
-             width: 100%;
-             height: 89vh;
-         }
-
-         .donate-form-bg {
-             margin-top: -157x;
-             padding: 40px;
-             background: #E8B65D;
-             background-image: url("images/donate bg.svg");
-             border-radius: 10px;
-         }
 
 
 
-         .donate_card_bg .cardp p {
-             color: white;
-             font-size: 17px;
-             font-weight: 700;
-         }
-
-         .course_button {
-             background: #02BD61;
-             border-radius: 10px;
-             width: 97%;
-         }
-
-         .donate_card_bg .card-btn a {
-             width: 105%;
-             background-color: #D08322;
-             border-radius: 15px;
-             font-weight: 600;
-             padding: 10px 38px;
-             border: 0;
-             cursor: pointer;
-             font-size: 13px;
-         }
-
-         .notice {
-             margin-top: 189px;
-         }
-
-         .notice-page .card_container {
-             margin: 161px 0;
-         }
-
-         .donate-page .card-body {
-             padding: 1.5rem !important;
-         }
-
-         .donate-page .btn-donate {
-             font-size: 1.125rem;
-             padding: 1rem;
-         }
-     }
-
-     @media(max-width:460px) {
-
-         .index-page .home {
-             width: 100%;
-             height: 89vh;
-         }
-
-         .home-background {
-             width: 100%;
-             height: 89vh;
-         }
-
-         .home-background .btn {
-             margin: 10px;
-             padding: 10px 17px;
-             font-size: 14px
-         }
-
-         .home_container {
-             bottom: 68px;
-         }
-
-         .home-background .content h1 {
-             margin-top: -55px;
-             color: #fff;
-             font-size: 36px;
-             line-height: 50px;
-         }
-
-         .home-background .content p {
-             color: #fff;
-             font-size: 14px;
-             line-height: 28.4px;
-         }
-
-         .donate_card_bg .cardp p {
-             color: white;
-             font-size: 17px;
-             font-weight: 700;
-         }
-
-         .donate_card_bg .card-btn a {
-             width: 100%;
-             border-radius: 15px;
-             padding: 10px 12px;
-             font-size: 13px;
-             margin-left: 0 auto;
-         }
-
-         .donate-form-bg {
-             margin-top: -214px;
-             padding: 40px 0;
-             background: #E8B65D;
-             background-image: url("images/donate bg.svg");
-             border-radius: 10px;
-         }
-
-         .course_search_form>div {
-             width: 102%;
-             margin-bottom: 15px;
-         }
-
-         .notice {
-             margin-top: 189px;
-         }
-     }
-
-
-
-
-     /* Media queries end */
+         /* Media queries end */
  </style>

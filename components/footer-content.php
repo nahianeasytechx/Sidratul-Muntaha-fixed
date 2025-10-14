@@ -8,14 +8,14 @@
     				<div class="footer_about">
     					<div class="logo_container">
     						<a href="index.php">
-    							<div class="logo_content">
-    								<!-- <div class="logo_img"><img src="images/logo.png" alt=""></div> -->
-    								<h2><b>LOGO</b></h2>
+    							<div class="logo_content my-2">
+    								<div class="logo_img"><img src="images/sidratul logo.png" alt="" class="w-50 "></div>
+    							
     							</div>
     						</a>
     					</div>
-    					<div class="footer_about_text">
-    						<p>Maecenas rutrum viverra sapien sed fermentum. Morbi tempor odio eget lacus tempus pulvinar.</p>
+    					<div class="footer_about_text ">
+    						<p class="mt-5 pt-5">Sidratul Muntaha</p>
     					</div>
     					<div class="footer_social">
     						<ul>

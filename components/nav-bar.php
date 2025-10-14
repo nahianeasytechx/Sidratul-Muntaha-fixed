@@ -79,12 +79,12 @@
         					</nav>
 
         					<!-- Language Toggle -->
-        					<!-- <div class="d-none d-lg-flex">
+        					<div class="d-none d-lg-flex">
         						<div class="language-toggle mx-2">
         							<button id="lang-toggle" class="lang-btn border-0" data-lang="en">EN</button>
         							<button id="lang-toggle" class="lang-btn active border-0" data-lang="bn">বাংলা</button>
 
-        						</div> -->
+        						</div>
 
 
         					</div>
