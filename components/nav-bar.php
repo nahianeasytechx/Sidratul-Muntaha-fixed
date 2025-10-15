@@ -15,7 +15,7 @@
         						</a>
         					</div>
         					<nav class="main_nav_container d-flex ">
-        						<ul class="main_nav mt-2">
+        						<ul class="main_nav">
         							<li
         								<?php
 										if ($current_page == 'index.php') {
@@ -67,7 +67,7 @@
         							</li>
         						</ul>
 
-        						<div class="donate-btn-section ">
+        						<div class="donate-btn-section d-lg-none">
         							<a href="donate.php" class="nav-donate-btn">Donate</a>
         						</div>
         						<!-- Hamburger -->
@@ -79,14 +79,16 @@
         					</nav>
 
         					<!-- Language Toggle -->
-        					<div class="d-none d-lg-flex">
+        					<!-- <div class="d-none d-lg-flex">
         						<div class="language-toggle mx-2">
         							<button id="lang-toggle" class="lang-btn border-0" data-lang="en">EN</button>
         							<button id="lang-toggle" class="lang-btn active border-0" data-lang="bn">বাংলা</button>
 
+        						</div> -->
+
+        						<div class="donate-btn-section d-none d-lg-block">
+        							<a href="donate.php" class="nav-donate-btn">Donate</a>
         						</div>
-
-
         					</div>
         				</div>
         			</div>

@@ -20,7 +20,7 @@
 		<script src="plugins/video-js/Youtube.min.js"></script>
 		<script src="plugins/parallax-js-master/parallax.min.js"></script>
 		<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
-		<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
 		<script src="js/custom.js"></script>
 
 		<script src="js/lightbox.js"></script>
@@ -126,7 +126,16 @@
 	<?php
 	}
 	?>
+			<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script src="js/lanToggle.js"></script>
+	    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        AOS.init({
+          duration: 1000,
+          once: true
+        });
+      });
+    </script>
 	<!-- Hidden Google Translate Element -->
 <div id="google_translate_element" style="display: none;"></div>
 

@@ -1,5 +1,10 @@
-    <!-- Footer Content -->
+    
+<div class="footer-full-content">
+				<!-- Join -->
+<?php require './components/join-platform-text.php'; ?>
+	<!-- Footer Content -->
     <footer class="footer">
+
     	<div class="container">
     		<div class="row">
 
@@ -9,13 +14,13 @@
     					<div class="logo_container">
     						<a href="index.php">
     							<div class="logo_content my-2">
-    								<div class="logo_img"><img src="images/sidratul logo.png" alt="" class="w-50 "></div>
+    								<div class="logo_img"><img src="images/sidratul logo.png" alt="" ></div>
     							
     							</div>
     						</a>
     					</div>
     					<div class="footer_about_text ">
-    						<p class="mt-5 pt-5">Sidratul Muntaha</p>
+    						<p class="">Sidratul Muntaha</p>
     					</div>
     					<div class="footer_social">
     						<ul>
@@ -25,9 +30,7 @@
     							<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
     						</ul>
     					</div>
-    					<div class="copyright">Copyright &copy;<script>
-    							document.write(new Date().getFullYear());
-    						</script> Sidratul Muntaha All rights reserved | Developed By <a href="https://easytechsolutions.xyz/" target="_blank">Easy Tech Solutions</a></div>
+    					
     				</div>
     			</div>
 
@@ -75,4 +78,8 @@
     			</div>
     		</div>
     	</div>
+	    					<div class="copyright py-3 text-center mt-0">Copyright &copy;<script>
+    							document.write(new Date().getFullYear());
+    						</script> Sidratul Muntaha All rights reserved | Developed By <a href="https://easytechsolutions.xyz/" target="_blank">Easy Tech Solutions</a></div>
     </footer>
+</div>
