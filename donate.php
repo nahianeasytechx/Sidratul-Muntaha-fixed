@@ -16,7 +16,7 @@ $page_title = 'Donate';
                 <div class="row">
                     <div class="col">
                         <div class="home_content text-center">
-                            <div class="home_title">Donate Now</div>
+                            <div data-aos="fade-up" class="home_title">Donate Now</div>
                             <div class="breadcrumbs">
                                 <ul>
                                     <li><a href="index.php">Home</a></li>
@@ -34,7 +34,7 @@ $page_title = 'Donate';
 <div class="donate-page ">
     <div class="container">
         <div class="row ">
-            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+            <div data-aos="fade-up" class="col-lg-6 col-md-12 mb-4 mb-lg-0">
                 <div>
                     <h3 class="section-title">Make a Difference Today</h3>
                     <p class="section-description">

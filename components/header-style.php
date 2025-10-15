@@ -72,6 +72,21 @@
          background: transparent;
      }
 
+     .menu_nav {
+         padding-top: 18px;
+     }
+
+     .menu_nav ul li {
+         margin-bottom: 20px;
+     }
+
+     .menu_nav ul li a {
+         font-size: 17px;
+         color: #000;
+         font-weight: 600;
+
+     }
+
      .main_nav li a:hover,
      .main_nav li.active a {
          background: #02BD61;
@@ -1288,7 +1303,7 @@
 
      .join .button a {
 
-         padding: 0 10px;
+         padding: 0 24px;
          line-height: 47px;
          font-size: 12px;
          font-weight: 600;
@@ -1302,8 +1317,8 @@
          width: 100%;
          background: #0F2920;
          color: #fff;
-         padding-top: 150px;
-         padding-bottom: 50px;
+         padding-top: 186px;
+         padding-bottom: 10px;
      }
 
      .footer_title {
@@ -1314,9 +1329,12 @@
          width: 50%;
      }
 
+     .footer_about_text {
+         padding: 0;
+     }
+
      .footer_about_text p {
-         margin-top: 48px;
-         padding-top: 48px;
+         padding-top: 28px;
      }
 
      .footer_contact_title {
@@ -1401,9 +1419,11 @@
              margin-top: 3px;
 
          }
-.main_nav{
-    margin-top: 1px;
-}
+
+         .main_nav {
+             margin-top: 1px;
+         }
+
          .main_nav_container {
              order: 2;
          }
@@ -1422,6 +1442,11 @@
              bottom: 132px;
              left: 0;
              width: 100%;
+         }
+
+         .border-bottom {
+             padding-bottom: 3px;
+             border-bottom: 1px solid #ccc;
          }
 
          .about-quotes .col-sm-12,
@@ -1489,32 +1514,37 @@
          }
 
          .menu {
-             width: 60%;
+             width: 40%;
              right: -100%;
              padding-left: 30px;
              padding-right: 30px;
              padding-top: 25px;
 
          }
-.mobile_nav_title {
-    padding-left: 5px;
-    padding-right: 1px;
-    margin: 10px 14px;
-}
+
+         .mobile_nav_title {
+             padding-left: 0px;
+             padding-right: 1px;
+             margin: 0px 14px;
+             text-align: start;
+             line-height: 26px;
+             font-size: 16px;
+         }
+
          .menu_close_container {
-    position: static;
-    top: 30px;
-    right: 0px;
-    width: 18px;
-    height: 18px;
-    transform-origin: center center;
-    -webkit-transform: rotate(45deg);
-    -moz-transform: rotate(45deg);
-    -ms-transform: rotate(45deg);
-    -o-transform: rotate(45deg);
-    transform: rotate(45deg);
-    cursor: pointer;
-}
+             position: static;
+             top: 30px;
+             right: 0px;
+             width: 18px;
+             height: 18px;
+             transform-origin: center center;
+             -webkit-transform: rotate(45deg);
+             -moz-transform: rotate(45deg);
+             -ms-transform: rotate(45deg);
+             -o-transform: rotate(45deg);
+             transform: rotate(45deg);
+             cursor: pointer;
+         }
 
          .join {
              position: absolute;
@@ -1533,6 +1563,14 @@
 
 
      @media(max-width:768px) {
+         .menu {
+             width: 50%;
+             right: -100%;
+             padding-left: 30px;
+             padding-right: 30px;
+             padding-top: 25px;
+         }
+
          .home_container {
              bottom: 119px;
          }
@@ -1596,9 +1634,27 @@
              padding: 10px 18px;
              font-size: 13px;
          }
+
+         .footer {
+
+             padding-top: 218px;
+         }
      }
 
      @media(max-width:575px) {
+         .menu {
+             width: 60%;
+             right: -100%;
+             padding-left: 30px;
+             padding-right: 30px;
+             padding-top: 25px;
+         }
+
+         .mobile_nav_title {
+             line-height: 20px;
+             font-size: 14px;
+         }
+
          .home_container {
              bottom: 68px;
          }
@@ -1669,9 +1725,10 @@
              left: 3%;
              width: 95%;
          }
+
          .footer_about_text p {
              margin-top: 0;
-             padding-top: 0;
+             padding-top: 10px;
          }
 
          .footer .logo_img img {
@@ -1680,6 +1737,24 @@
      }
 
      @media(max-width:460px) {
+         .menu {
+             width: 80%;
+             right: -100%;
+             padding-left: 30px;
+             padding-right: 30px;
+             padding-top: 25px;
+         }
+
+         .menu_nav ul li {
+             margin-bottom: 18px;
+         }
+
+         .menu_nav ul li a {
+             font-size: 17px;
+             color: #000;
+             font-weight: 600;
+
+         }
 
          .index-page .home {
              width: 100%;
@@ -1745,6 +1820,10 @@
              margin-top: 189px;
          }
 
+         .footer {
+
+             padding-top: 212px;
+         }
 
      }
 

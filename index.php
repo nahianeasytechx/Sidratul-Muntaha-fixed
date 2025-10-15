@@ -43,6 +43,11 @@ $page_title = 'Home'; // Set the page title
     left: 3%;
     background: transparent;
 }
+.footer {
+
+    padding-top: 228px;
+    padding-bottom: 50px;
+}
 	}
 </style>
 <!--=======================================================================-->

@@ -1,13 +1,13 @@
     <!-- Mobile Menu Bar -->
     <div class="menu d-flex flex-column align-items-end justify-content-start text-right menu_mm trans_400">
-    	<div class="my-2 d-flex flex-wrap justify-content-between w-100 gap-1">
+    	<div class="my-2 d-flex  justify-content-between w-100 gap-1 border-bottom">
     		<div class="logo_container">
     			<a href="index.php">
     				<div class="logo_content d-flex justify-content-between">
     					<div class="logo_img me-1">
     						<img src="images/sidratul logo.png" alt="sidratul logo.png" class="img-fluid">
     					</div>
-				<p class="mobile_nav_title">Sidratul  Muntaha </p>
+				<p class="mobile_nav_title">Sidratul <br> Muntaha </p>
     				</div>
     			</a>
     		</div>
